@@ -1,4 +1,4 @@
-[English](Home) | **简体中文**
+English (closed)| **简体中文**
 
 # TWOTP1 虚拟基层系统 — Wiki 首页
 
