@@ -38,7 +38,7 @@ TWOTP1（虚拟基层系统）是一款轻量创新型虚拟运行系统。用�
 
 ## 使用方法
 
-1. 从[代码仓库](https://github.com/xirifengjing/TWOTP1-System)下载 `TWOTP1 虚拟基层系统 程序.html` 到本地。
+1. 从[代码仓库](https://github.com/xirifengjing/TWOTP1-System)下载 `TWOTP1 虚拟基层系统 程序.html`（具体文件按版本号选择）到本地。
 2. 使用任意现代浏览器（推荐 Chrome/Edge 100+、Firefox 99+、Safari 15+）打开该 HTML 文件，系统立即启动，无需安装。
 3. 使用须知：
    - 运行过程中产生的临时缓存和应用数据会在重启后自动清理。
